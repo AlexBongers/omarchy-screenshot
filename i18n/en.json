@@ -1,0 +1,8 @@
+{
+  "tooltip": "Screenshot (left click: capture, right click: modes)",
+  "title": "Screenshot",
+  "region": "Region",
+  "window": "Window",
+  "fullscreen": "Fullscreen",
+  "ocr": "Copy text (OCR)"
+}

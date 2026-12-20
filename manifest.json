@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "exl999.screenshot",
+  "name": "Screenshot",
+  "version": "1.0.0",
+  "author": "exl999",
+  "description": "Minimalist screenshot button in the bar (left click for screenshot, right click for modes)",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Screenshot",
+    "description": "Minimalist screenshot button in the bar",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
